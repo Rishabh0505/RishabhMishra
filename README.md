@@ -2,6 +2,7 @@
 
 [![Tests](https://github.com/stasnowaczyk/google-health-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/stasnowaczyk/google-health-mcp/actions/workflows/test.yml)
 [![Glama score](https://glama.ai/mcp/servers/stasnowaczyk/google-health-mcp/badges/score.svg)](https://glama.ai/mcp/servers/stasnowaczyk/google-health-mcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/stasnowaczyk/google-health-mcp)
 [![npm](https://img.shields.io/npm/v/@stasnowaczyk/google-health-mcp?logo=npm&color=cb3837)](https://www.npmjs.com/package/@stasnowaczyk/google-health-mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Node >= 20](https://img.shields.io/badge/node-%3E%3D20-339933?logo=node.js&logoColor=white)
